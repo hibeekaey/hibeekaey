@@ -11,6 +11,7 @@ its own engineers.
 - [agent-sync](https://github.com/hibeekaey/agent-sync): one memory, every
   agent. A single-file POSIX sh CLI keeping 17 AI coding agents on one
   synthesized memory file. Launched August 2026.
+- [fleet](https://github.com/hibeekaey/fleet): a file ledger, long-running lanes and a read-only lane map for coordinated coding agents
 - [oss-engineering-standards](https://github.com/cuesoftinc/oss-engineering-standards):
   the engineering standard the CueLABS portfolio is built to.
 - [Cueprise](https://cueprise.cuesoft.io): a business management system for
