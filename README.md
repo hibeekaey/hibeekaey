@@ -68,11 +68,25 @@ these things together.
 
 ## Also building
 
-- [oss-engineering-standards](https://github.com/cuesoftinc/oss-engineering-standards):
-  the engineering standard the CueLABS portfolio is built to.
+- [CueLABS Engineering Standards](https://github.com/cuesoftinc/oss-engineering-standards):
+  cross-agent engineering skills, templates, and validation tools that establish
+  consistent engineering practices across the CueLABS portfolio.
+- [Apparule](https://github.com/cuesoftinc/apparule): an open-source fashion
+  platform that estimates body measurements from two phone photos, keeps them
+  in a private vault, and connects customers with designers to discover and
+  commission outfits. [Visit Apparule](https://apparule.cuesoft.io).
 - [Cueprise](https://cueprise.cuesoft.io): a business management system for
   accounting, inventory, sales, customers and staff, licensed per business and
   deployed on each client's own cloud.
+
+Explore the wider [CueLABS portfolio](https://cuelabs.cuesoft.io), where
+engineers build open-source products in public.
+
+## Previous open-source work
+
+- [OneUptime](https://github.com/OneUptime/oneuptime): core contributor,
+  2019–2021. Built real-time alerting infrastructure, monitoring probes,
+  and a server-monitor daemon for the observability platform.
 
 ## The research question
 
